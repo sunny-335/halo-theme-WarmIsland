@@ -27,7 +27,7 @@ git --version  # git version 2.x.x
 ## 克隆与安装
 
 ```bash
-git clone https://git.nxxy335.top/nxxy335/halo-theme-WarmIsland.git
+git clone https://github.com/sunny-335/halo-theme-WarmIsland.git
 cd halo-theme-WarmIsland
 pnpm install
 ```
@@ -154,7 +154,7 @@ WarmIsland/
 
 | 技术 | 版本 | 用途 |
 |------|------|------|
-| [Halo](https://www.halo.run/) | 2.27.0+ | 博客运行时，提供 Finder API 与主题渲染 |
+| [Halo](https://www.halo.run/) | 2.27+ | 博客运行时，提供 Finder API 与主题渲染 |
 | [Astro](https://astro.build) | 6.x | 组件开发，构建输出静态 `.html` 模板 |
 | [Thymeleaf](https://www.thymeleaf.org/) | - | Halo 服务端模板引擎（源码里直接写 `th:*`） |
 
@@ -164,7 +164,7 @@ WarmIsland/
 |------|------|
 | [SCSS](https://sass-lang.com/) | 样式预处理，CSS 变量驱动的配色系统 |
 | 原生 JavaScript | 滚动、菜单、主题切换、无限滚动等交互，无前端框架运行时 |
-| [LightGallery](https://www.lightgalleryjs.com/) 2.9.0（GPLv3） | 图片灯箱，默认内置；安装 lightgallery.js 插件后自动让位 |
+| [LightGallery](https://www.lightgalleryjs.com/) 2.9.0（GPLv3） | 图片灯箱，默认内置；安装 [lightgallery.js 灯箱](https://www.halo.run/store/apps/app-OoggD) 插件后自动让位 |
 | [LXGW WenKai](https://github.com/lxgw/LxgwWenKai)（OFL 1.1） | 本地字体分片，随主题自托管，无远程字体请求 |
 | Halo 插件生态 | 评论、代码高亮、服务端字数统计等由 Halo 与可选插件提供 |
 

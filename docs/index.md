@@ -14,7 +14,7 @@ hero:
       link: /config/basic
     - theme: alt
       text: 源码仓库
-      link: https://git.nxxy335.top/nxxy335/halo-theme-WarmIsland
+      link: https://github.com/sunny-335/halo-theme-WarmIsland
 
 features:
   - title: 🎨 精致视觉

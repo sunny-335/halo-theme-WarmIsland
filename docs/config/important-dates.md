@@ -1,6 +1,6 @@
 # 记得
 
-「记得」模块对应 [plugin-important-dates](https://github.com/yyliucha/plugin-important-dates) 插件的前台页面 `/important-dates`，用于展示重要日期、牵挂的人与座驾（爱车）信息。
+「记得」模块对应 [记得](https://www.halo.run/store/apps/app-wtkr8mmg) 插件的前台页面 `/important-dates`，用于展示重要日期、牵挂的人与座驾（爱车）信息。
 
 ## 配置项一览
 
@@ -20,7 +20,7 @@ idates_page_subtitle: "记着重要的日子、惦记的人，还有陪你跑的
 ::: danger
 本页依赖 Halo 的 **plugin-important-dates**（记得）插件。未安装插件时 `/important-dates` 路由不存在，页面不会显示。
 
-安装方式：Halo 后台 → **插件** → **安装** → 上传 jar，或直接前往 [GitHub Releases](https://github.com/yyliucha/plugin-important-dates/releases) 下载。
+安装方式：Halo 后台 → **插件** → **安装**，或从 [Halo 应用市场](https://www.halo.run/store/apps/app-wtkr8mmg) 下载「记得」插件后上传 jar。
 :::
 
 ## 数据来源

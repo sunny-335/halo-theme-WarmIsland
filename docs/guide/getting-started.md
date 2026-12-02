@@ -14,7 +14,7 @@ WarmIsland（暖屿）是一款为 [Halo](https://halo.run) 打造的博客主�
 
 ## 前置要求
 
-- **Halo >= 2.27.0**（主题 `theme.yaml` 声明 `requires: ">=2.27.0"`；页面布局契约与微信读书页面依赖 2.27 的能力）
+- **Halo 2.27+**
 - 已安装并运行 Halo 实例
 - 如需插件页面（瞬间、图库、友链、订阅等），另需安装对应插件
 
@@ -29,7 +29,7 @@ WarmIsland（暖屿）是一款为 [Halo](https://halo.run) 打造的博客主�
 
 ### 方式二：本地上传安装
 
-1. 从 [源码仓库](https://git.nxxy335.top/nxxy335/halo-theme-WarmIsland) 的 Releases / 发行版页面下载最新版本的 `.zip` 安装包
+1. 从 [源码仓库](https://github.com/sunny-335/halo-theme-WarmIsland) 的 Releases / 发行版页面下载最新版本的 `.zip` 安装包
 2. 登录 Halo 后台管理控制台
 3. 进入 **主题** → **安装** → 选择 **本地上传**
 4. 上传下载的 `.zip` 文件

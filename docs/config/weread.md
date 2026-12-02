@@ -1,11 +1,7 @@
 # 微信读书
 
 微信读书模块用于展示书架与阅读记录，主题提供 `weread.html` 自定义页面模板，
-数据由[微信读书插件](https://github.com/yeora26/halo-weread-plugin)提供，访客无需登录即可查看。
-
-::: info
-该页面依赖 Halo **2.27+** 的能力；主题声明的兼容范围为 `>=2.27.0`。
-:::
+数据由[微信读书（WeRead）信息展示](https://www.halo.run/store/apps/app-euk8by8o)插件提供，访客无需登录即可查看。
 
 ## 配置项一览
 

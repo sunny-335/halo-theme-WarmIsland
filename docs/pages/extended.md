@@ -13,7 +13,7 @@ WarmIsland 主题深度集成了多款 Halo 插件，提供了丰富的扩展页
 | 豆瓣 | [plugin-douban](https://www.halo.run/store/apps/app-srBOL) | `/douban` |
 | 装备 | [equipment](https://www.halo.run/store/apps/app-ytygyqml) | `/equipments` |
 | Steam | [steam](https://www.halo.run/store/apps/app-0ojqyzfh) | `/steam` |
-| 记得 | [plugin-important-dates](https://github.com/yyliucha/plugin-important-dates) | `/important-dates` |
+| 记得 | [plugin-important-dates](https://www.halo.run/store/apps/app-wtkr8mmg) | `/important-dates` |
 
 > 「朋友圈」（`plugin-friends`）插件已不再提供，其 feed / RSS 聚合能力由官方「链接管理」插件的订阅取代。
 > 主题保留的 `friends.html` 仅供旧站点兼容，新站点请使用订阅模板，详见[订阅页面](/pages/subscriptions)。
@@ -45,7 +45,7 @@ WarmIsland 主题深度集成了多款 Halo 插件，提供了丰富的扩展页
 
 ## 记得页面
 
-[记得插件](https://github.com/yyliucha/plugin-important-dates)记录重要的日子、牵挂的人与座驾，「生活 / 爱车」双视图展示：
+[记得插件](https://www.halo.run/store/apps/app-wtkr8mmg)记录重要的日子、牵挂的人与座驾，「生活 / 爱车」双视图展示：
 
 - 重要日期（含农历）与倒计时便签
 - 牵挂的人：大头贴、昵称、关系与生日倒计时
@@ -57,3 +57,14 @@ WarmIsland 主题深度集成了多款 Halo 插件，提供了丰富的扩展页
 ::: info
 扩展页面需要安装对应的 Halo 插件才能使用。如果插件未安装，页面会显示友好的提示信息。
 :::
+
+## 插件下载地址
+
+- [装备管理](https://www.halo.run/store/apps/app-ytygyqml)
+- [豆瓣](https://www.halo.run/store/apps/app-srBOL)
+- [Steam 信息展示](https://www.halo.run/store/apps/app-0ojqyzfh)
+- [微信读书（WeRead）信息展示](https://www.halo.run/store/apps/app-euk8by8o)
+- [记得](https://www.halo.run/store/apps/app-wtkr8mmg)
+- [文章组件](https://www.halo.run/store/apps/app-znvyzqbj)
+- [API 扩展包](https://www.halo.run/store/apps/app-di1jh8gd)
+- [lightgallery.js 灯箱](https://www.halo.run/store/apps/app-OoggD)
