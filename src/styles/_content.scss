@@ -282,6 +282,36 @@
   }
 }
 
+/* --------------------------------------------------------------------------
+   章节标题常驻吸顶（文章页）
+   --------------------------------------------------------------------------
+   JS 会把目录的一级标题（正文中层级最高的标题）标记为
+   .wi-post__section-title。这些标题在滚动时固定在上边框下方一点；
+   后一个标题滚到同一位置时靠 DOM 顺序覆盖前一个，实现「换章」。
+   背景必须不透明，否则下层正文文字会透过标题显示。 */
+
+/* 点击目录 / 锚点跳转的落点与吸顶位置必须相同，否则滚动结束时会二次跳动。
+   单页、留言板沿用上面共用的 88px（避开固定导航栏），不受影响。 */
+.wi-post__body :is(h1, h2, h3, h4, h5, h6) {
+  scroll-margin-top: 16px;
+}
+
+.wi-post__body .wi-post__section-title {
+  position: sticky;
+  top: 16px;
+  z-index: 2;
+  width: 100%;
+  background-color: var(--bg);
+  padding-block: 8px 10px;
+  padding-inline: 4px;
+}
+
+/* 点击目录「上翻」时由脚本临时标记：本轮不吸顶，让前一章节内容自然呈现；
+   下一次向下滚动会自动恢复。 */
+.wi-post__body.wi-post__body--no-sticky .wi-post__section-title {
+  position: static;
+}
+
 /* 移动端：标题逐级收敛，正文行高放宽 */
 @media (max-width: 768px) {
   .wi-post__body,
