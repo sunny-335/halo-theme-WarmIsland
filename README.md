@@ -2,7 +2,7 @@
 
 暖如灯火，静如留白。暖屿以柔和的色调和舒缓的节奏回归内容本身，为记录与阅读留出一方安静从容的角落。
 
-![WarmIsland Preview](https://git.nxxy335.top/nxxy335/halo-theme-WarmIsland/raw/branch/main/WarmIsland%20Preview.webp)
+![WarmIsland Preview](https://gitee.com/nxxy335/halo-theme-WarmIsland/raw/main/WarmIsland%20Preview.webp)
 
 > 预览图随安装包分发（包根目录 `WarmIsland Preview.webp`）。
 
